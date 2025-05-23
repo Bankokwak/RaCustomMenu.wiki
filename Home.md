@@ -2,5 +2,5 @@
 This documentation is for plugin creator who want use RaCustomMenu API.
 
 # Development Guides
-- Provider
+- [Provider](https://github.com/Bankokwak/RaCustomMenu/wiki/Provider)
 - Dynamic Provider
