@@ -1,0 +1,1 @@
+Write by a french guys, tell me if something are wrong in the wiki.
