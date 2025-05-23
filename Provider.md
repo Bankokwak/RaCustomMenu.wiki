@@ -1,5 +1,5 @@
 Provider is a base class.
-To add your Provider you need to creeate a class who need to inherits Provider
+To add your Provider you need to create a class who need to inherits Provider
 
 - Create a new class
 
